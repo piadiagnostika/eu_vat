@@ -260,7 +260,7 @@ doc_events = {
         "validate": "eu_vat.api.validate_eu_vat"
     }
 }
-after_install = "eu_vat.install.after_install"
+
 # Automatically load custom form client scripts for Customer and Supplier
 doctype_js = {
     "Customer": "public/js/customer.js",
