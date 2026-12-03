@@ -34,6 +34,8 @@ Official EU VAT validation, VIES real-time registry verification, and automatic 
 - **Frappe Framework**: v16 (actively tested & supported)
 - **ERPNext**: v16 (actively tested & supported)
 - Python packages: `requests` (included with Frappe)
+- **Tax Categories**: The standard tax categories (**Domestic**, **EU B2B**, **Import**) must already exist in your site.
+
 
 ---
 
