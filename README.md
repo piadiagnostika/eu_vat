@@ -105,7 +105,7 @@ If a user manually selects or leaves the Tax Category as **`EU B2B`**, validatio
     │  [NO]      [YES]
     │    │         │
     │    │         ▼
-    │    │   Country Matches Customer Country?
+    │    │   VAT Prefix Matches Customer Country?
     │    │         │
     │    │    ┌────┴────┐
     │    │    ▼         ▼
